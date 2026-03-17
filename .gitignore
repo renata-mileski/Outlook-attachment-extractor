@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.ost
+*.pst
+# Ignorar a pasta onde os anexos são salvos localmente
+ANEXO_CIDINHA*/
